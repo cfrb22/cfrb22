@@ -1,39 +1,32 @@
-Olá, sejam Bem-vindos! 👋
+# Olá, sou o Christian Bomfim 👋
 
+Desenvolvedor de sistemas web e engenheiro de contexto para agentes de IA. Formado em Sistemas de Informação (Multivix, 2026), trabalho com automação de processos e com agentes de IA.
 
-<!--
-**cfrb22/cfrb22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧠 Foco atual: Engenharia de Contexto
 
-Here are some ideas to get you started:
+Organizo o que um agente precisa saber (regras de negócio, decisões de arquitetura, padrões técnicos e limites de segurança) em documentação viva. Assim, as respostas e o código saem consistentes e fáceis de revisar.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projetos
 
-[![Blog](https://img.shields.io/website?label=cfrb22.com&style=for-the-badge&url=https://https://cfrb22.github.io/hz//)](https://cfrb22.github.io/hz/)
-[![Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)]()
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)]()
-[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)]()
+- **Vesper**: chatbot web com IA em produção, com login por convite, controle de uso, respostas em streaming, memória de conversa e backup testado.
+- **Agentes de atendimento e finanças**: fluxos no WhatsApp (Evolution API, n8n e GPT-4o) e no Telegram (OpenAI, Groq Llama e Whisper para áudio).
+- **Relatórios executivos com IA**: prompts estruturados e base de conhecimento no Copilot Studio, para padronizar relatórios a partir de dados operacionais.
 
-<div align="center">
-  <a href="https://github.com/cfrb22">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=cfrb22&show_icons=true&theme=maroongold&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cfrb22&layout=compact&langs_count=7&theme=maroongold"/>
-</div>
+## 🛠️ Stack
 
-## Tecnologias que eu uso no meu dia
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
 
-<div style="display: inline_block">
-  <img align="center" alt="html5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img align="center" alt="css" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img align="center" alt="js" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
- 
-</div><br/>
+## 📫 Contato
 
-![snake gif](https://github.com/cfrb22/cfrb22/blob/output/github-contribution-grid-snake.svg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christian-bomfim-33b075219/)
